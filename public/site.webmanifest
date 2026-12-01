@@ -1,0 +1,8 @@
+{
+  "name": "Convoq Tech",
+  "short_name": "Convoq Tech",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }],
+  "theme_color": "#0B1530",
+  "background_color": "#F6F7FB",
+  "display": "browser"
+}
